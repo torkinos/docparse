@@ -1,0 +1,17 @@
+{
+  "name": "docparse",
+  "version": "0.1.0",
+  "description": "Extract document data from screen-share videos, 100% locally: ffmpeg frame extraction + local vision model transcription + LLM organization",
+  "type": "module",
+  "bin": {
+    "docparse": "./bin/docparse.js"
+  },
+  "engines": {
+    "node": ">=22.17"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@qvac/sdk": "^0.15.0",
+    "ffmpeg-static": "^5.2.0"
+  }
+}
