@@ -14,7 +14,8 @@ docparse run screen-recording.mp4
 open output/documents.md
 ```
 
-> First run downloads the vision model (~3.1 GB for the default) into the QVAC
+> First run downloads the vision model (~18.5 GB for the default `qwen-27b`;
+> use `--model qwen-4b` on machines with less than 24 GB RAM) into the QVAC
 > cache — a progress bar keeps you company. Every run after that starts
 > instantly. Requires Node >= 22.17.
 
@@ -63,7 +64,8 @@ frames failed to transcribe (rerun to retry them).
 
 | preset | model | download | notes |
 |---|---|---|---|
-| `qwen-4b` | Qwen3.5-4B multimodal Q4_K_M | ~3.1 GB | default — best transcription quality |
+| `qwen-27b` | Qwen3.6-27B multimodal Q4_K_XL | ~18.5 GB | default — highest quality; needs ~24 GB+ RAM |
+| `qwen-4b` | Qwen3.5-4B multimodal Q4_K_M | ~3.1 GB | best quality/speed balance for smaller machines |
 | `qwen-2b` | Qwen3.5-2B multimodal Q4_K_M | ~1.6 GB | good quality, ~2× faster |
 | `qwen-0.8b` | Qwen3.5-0.8B multimodal Q4_K_M | ~0.6 GB | fast smoke tests |
 | `smolvlm-500m` | SmolVLM2-500M Q8_0 | ~0.5 GB | smallest footprint |
